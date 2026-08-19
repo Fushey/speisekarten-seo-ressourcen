@@ -1,0 +1,39 @@
+{
+  "restaurant": {
+    "name": "Osteria Bella Luna",
+    "description": "Italienische Küche, hausgemachte Pasta und Pizza aus dem Ofen.",
+    "address": "Großer Burstah 46-48, 20457 Hamburg",
+    "menu_url": "https://speiso.com/karte/osteria-bella-luna"
+  },
+  "categories": [
+    {
+      "name": "Antipasti",
+      "items": [
+        {
+          "name": "Bruschetta al Pomodoro",
+          "description": "Geröstetes Sauerteigbrot, Kirschtomaten, Basilikum und Olivenöl",
+          "price": 8.9,
+          "labels": ["vegetarisch"]
+        },
+        {
+          "name": "Vitello Tonnato",
+          "description": "Hauchdünnes Kalbfleisch, Thunfischcreme und Kapern",
+          "price": 15.9,
+          "allergens": ["C", "D", "G"]
+        }
+      ]
+    },
+    {
+      "name": "Pasta Fresca",
+      "items": [
+        {
+          "name": "Ravioli di Zucca",
+          "description": "Kürbisfüllung, Salbeibutter, Haselnuss und Pecorino",
+          "price": 16.5,
+          "labels": ["vegetarisch"],
+          "allergens": ["A", "C", "G", "H"]
+        }
+      ]
+    }
+  ]
+}
